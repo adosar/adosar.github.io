@@ -58,6 +58,7 @@ of top-performing MOFs for hydrogen storage.
 
 ## 🏅 Scholarships & Awards
 
+* Chatzimarinaki Award, Department of Chemistry, University of Crete, 2026
 * Postgraduate Fellowship, Vasileios Apollon Anagnostakis Bequest Fellowship, 2026
 * Excellence Award “Professor Zoe Dimitriadis Prize”, 2025
 * Best MSc Thesis Award (3rd place), [Federation of European Materials Societies][fems], 2025
